@@ -43,4 +43,10 @@
         <description>Created after removal of "Say fuck to your AI job script" from tsune</description>
         <accepts>Say-fuck-to-AI-jobscript.html</accepts>
     </rule>
+    <rule id="47b85081">
+        <description>Created after removal of "volume per lattice point and the packing density are determined by
+            vonorms" from tsune
+        </description>
+        <accepts>volume-per-lattice-point-and-the-packing-density-are-determined-by-vonorms.html</accepts>
+    </rule>
 </rules>
