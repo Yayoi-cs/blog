@@ -115,6 +115,16 @@ The KV cache size can be calculated deterministically from Qwen's dimensions and
 The benefit of PD disaggregation is that Prefill and Decode can be optimized independently.
 For example, a Prefill-heavy PD ratio gives a pure TTFT improvement. Likewise, ITL can be optimized independently on the Decode side.
 
+This optimization technique is excellent.
+Therefore, we have the results of each step-by-step optimization for both prefill-optimization and decode-optimization, but not the overall TPS optimization results.
+In the end of the competitioni I asked ChatGPT and Claude how AI review our slide objectively.
+However, the fucking AI said "Target experiments for overall optimization have not been conducted. Differences in overall TPS can only be confirmed between baseline and final evaluation".
+You see the fucking review? That is the good point of pd-disaggregation.
+If you see the part of prefill and decode, we can see the optimization story.
+Their fucking review are based on general theory of optimization without depth understanding.
+If your AI flag this point, you and ur fucking AI doesn't understand this point.
+Why I write this part? cuz my fucking AI flagged this shit when I ordered them to review this blog.
+
 ### Calculations
 
 Since input and output token length were specified, we could calculate the inference specifications, such as the size of KV cache, and the TP requirements.
